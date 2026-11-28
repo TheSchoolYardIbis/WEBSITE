@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Puzzle Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Daily Puzzle Arcade</h1>
+        <p>Your daily destination for quick word games and puzzles.</p>
+        <nav>
+            <a href="index.html">Home / Arcade</a> | 
+            <a href="reading.html">Reading Room</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="game-container">
+            <h2>Today's Word Scramble</h2>
+            <p id="clue">Unscramble the letters to find today's secret word:</p>
+            <p id="scrambled-word" class="puzzle-box">L E A P P</p>
+            
+            <input type="text" id="user-guess" placeholder="Type your guess here...">
+            <button onclick="checkGuess()">Submit Guess</button>
+            <p id="feedback"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Daily Puzzle Arcade. Built from scratch.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
